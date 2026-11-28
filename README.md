@@ -20,6 +20,14 @@
 
 ---
 
+## Quick start (60 seconds)
+
+There is nothing to install: wOS is a specification, not a package. Pick a level (Core, Extended, or Strict), then paste this to your agent:
+
+> Adopt the wOS protocol at **Core** conformance. Load `AGENTS.md` at the root of github.com/wgnr-ai/wOS and apply its directives to your own responses from now on. Declare your conformance level before proceeding.
+
+The declaration in the agent's next reply is your confirmation it took. Levels, skill install, and validation checks: [How to adopt it](#how-to-adopt-it) below.
+
 ## What it is
 
 wOS governs seven doctrine domains an agent must master to be trustworthy: **communication**, **verification**, **escalation**, **identity**, **delegation**, **memory**, and **lifecycle**. The standard is a specification, not a framework. wOS does not replace your agent runtime, your model, or your orchestration layer. It sits on top of them, defining the behavioral contract an agent must satisfy to interoperate safely with humans, peers, and downstream systems. Read the spec, adopt the directives, ship an agent that behaves.
@@ -43,11 +51,7 @@ The lowest-friction entry point is the **verification domain**: a single directi
 
 ### Tell your agent
 
-Paste this to your agent (works with any agent that can read a URL or file):
-
-> Adopt the wOS protocol at **Core** conformance. Load `AGENTS.md` at the root of github.com/wgnr-ai/wOS and apply its directives to your own responses from now on. Declare your conformance level before proceeding.
-
-Use **Extended** for orchestrators and multi-agent systems, **Strict** for long-running agents with persistent state. One word does the work: *"read this"* gets you a summary of wOS; *"adopt this at Core conformance"* gets you conformance.
+The paste block is [at the top](#quick-start-60-seconds); it works with any agent that can read a URL or file. Use **Extended** for orchestrators and multi-agent systems, **Strict** for long-running agents with persistent state. One word does the work: *"read this"* gets you a summary of wOS; *"adopt this at Core conformance"* gets you conformance.
 
 ## What's new in v0.11 (ratified 2026-11-22)
 
