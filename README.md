@@ -76,6 +76,7 @@ wOS does not compete with adjacent standards. It occupies the quadrant they leav
 
 | Standard | What it governs | Relationship |
 |---|---|---|
+| [wRS](https://wrs.wgnr.ai) (wgnr.ai) | How agents change | Sibling — behavior vs. change |
 | [ACS](https://github.com/microsoft/agent-governance-toolkit) (Microsoft) | Security policy | Complementary — security vs. behavior |
 | [AGENTS.md](https://agents.md/) (AAIF) | Context and instructions | Complementary — knowledge vs. behavior |
 | [Agent OS](https://buildermethods.com/agent-os) (Builder Methods) | Coding standards | Complementary — code quality vs. behavior |
