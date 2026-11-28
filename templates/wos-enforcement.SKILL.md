@@ -4,10 +4,7 @@ description: "Use when delivering under wOS conformance; gating checks."
 version: 1.1.0
 author: wgnr.ai
 license: Apache-2.0
-platforms: [linux, macos, windows]
 metadata:
-  hermes:
-    tags: [wos, conformance, governance, pre-delivery, checks]
   wos:
     spec_version: "0.11"
     conformance_level: "configurable"
