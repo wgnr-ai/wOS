@@ -8,6 +8,8 @@
 
 <h3 align="center">The open behavioral design standard for AI agents.</h3>
 
+<p align="center"><strong>wOS</strong> stands for <strong>wgnr.ai Operating Standard</strong>.</p>
+
 <p align="center">
   <a href="SPECIFICATION.md">Read the Spec</a> · <a href="AGENTS.md">Agent Instructions</a> · <a href="templates/">Templates</a> · <a href="docs/bound-vs-unbound-text.md">Design Rationale</a> · <a href="CONTRIBUTING.md">Contribute</a> · <a href="https://wos.wgnr.ai">Website</a>
 </p>
