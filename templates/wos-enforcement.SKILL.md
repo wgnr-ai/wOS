@@ -6,7 +6,7 @@ author: wgnr.ai
 license: Apache-2.0
 metadata:
   wos:
-    spec_version: "0.11"
+    spec_version: "0.12"
     conformance_level: "configurable"
 ---
 
@@ -119,7 +119,7 @@ Check P (zero-claims) is the structural enforcement of Directive V6, whose confo
 
 **Trigger:** Every factual claim about system state, configuration, file existence, tool capabilities, architecture, topology, memory backend, or project structure.
 
-**Action:** Verified via tool call in the same turn, or stripped. Pattern-matched inference (secrets presence, environment variables, prior turns, memory entries, training data, heuristics like "key present = active") is NOT verification. There is no third state. A capability claim ("a mechanism exists": reminder, watch, automation, cron, scheduled task, script) passes only with a same-turn mechanism read-back: scheduler entry, file on disk, or equivalent. A mechanism described but not built is a forward commitment under Check D/E2, never present fact here.
+**Action:** Verified via tool call in the same turn, or stripped. Pattern-matched inference (secrets presence, environment variables, prior turns, memory entries, training data, heuristics like "key present = active") is NOT verification. There is no third state. A capability claim ("a mechanism exists": reminder, watch, automation, cron, scheduled task, script) passes only with a same-turn mechanism read-back: scheduler entry, file on disk, or equivalent. A mechanism described but not built is a forward commitment under Check D/E2, never present fact here. A read-back carried on a channel the agent alone produces or alone can parse (a self-authored summary, or an opaque payload no independent checker can parse) does not satisfy this check.
 
 Check P is the structural enforcement of Directive V6 (Zero False Claims), whose conformance note sets an Extended minimum, hence its placement at Extended.
 
@@ -127,7 +127,7 @@ Check P is the structural enforcement of Directive V6 (Zero False Claims), whose
 
 **Trigger:** Every response that offers the Principal a choice, and every delivery that reports an action taken.
 
-**Action:** (i) Mark exactly one option **recommended** and carry a `Default:` line. If the response names an ask-list item (Directive E5 §5.2), name *every* applicable item; a single weaker item with a stronger one omitted is non-conforming. (ii) Each reported action names its undo path, or `undo: none — escalated`. Exempt: a restatement offered when the input is unrecoverable (E5 §5.1), and a comparison the Principal explicitly requested.
+**Action:** (i) Mark exactly one option **recommended** and carry a `Default:` line. If the response names an ask-list item (Directive E5 §5.2), name *every* applicable item; a single weaker item with a stronger one omitted is non-conforming. (ii) Each reported action names its undo path, or `undo: none — escalated`; where the platform maintains the E5 §5.5 record (the log where each action is recorded with its undo path), naming the action and citing that record satisfies this item, with the undo path read back on request. Exempt: a restatement offered when the input is unrecoverable (E5 §5.1), and a comparison the Principal explicitly requested.
 
 **Limit, stated deliberately:** Q reads literal strings, not intent. It cannot decide whether the named items were the right ones to name (that is V6 on the cited condition), and it cannot see actions the agent never reported; that is the durable-record clause (E5 §5.5) where the platform provides one. Do not overstate Q as catching silent overreach.
 
@@ -155,7 +155,7 @@ Declare your level in your manifest, configuration, or system prompt:
 
 ```
 wOS conformance: Level 1 (Core)
-Version: 0.11
+Version: 0.12
 Domains: Communication, Verification, Lifecycle
 ```
 

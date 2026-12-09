@@ -1,5 +1,5 @@
 {
-  "spec_version": "0.11",
+  "spec_version": "0.12",
   "conformance_level": 1,
   "domains": ["communication", "verification", "lifecycle"],
   "directives": {
@@ -12,6 +12,7 @@
     "V3": { "implementation": "skill" },
     "V4": { "implementation": "skill" },
     "V5": { "implementation": "skill" },
+    "V9": { "implementation": "skill" },
     "L1": { "implementation": "prompt" },
     "L2": { "implementation": "prompt" }
   },

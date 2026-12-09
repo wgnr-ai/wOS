@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/wos-logo-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/wos-logo-light.png">
-    <img alt="wOS v0.11 — Agent behavior, designed." width="300">
+    <img alt="wOS v0.12 — Agent behavior, designed." width="300">
   </picture>
 </p>
 
@@ -14,7 +14,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="License">
-  <img src="https://img.shields.io/badge/spec-v0.11-orange" alt="Spec Version">
+  <img src="https://img.shields.io/badge/spec-v0.12-orange" alt="Spec Version">
   <img src="https://img.shields.io/badge/status-Draft-yellow" alt="Status">
 </p>
 
@@ -52,6 +52,12 @@ The lowest-friction entry point is the **verification domain**: a single directi
 ### Tell your agent
 
 The paste block is [at the top](#quick-start-60-seconds); it works with any agent that can read a URL or file. Use **Extended** for orchestrators and multi-agent systems, **Strict** for long-running agents with persistent state. One word does the work: *"read this"* gets you a summary of wOS; *"adopt this at Core conformance"* gets you conformance.
+
+## What's new in v0.12 (ratified 2026-12-08)
+
+**Added — V9: Bound evidence channels.** Evidence offered to satisfy any verification must be bound byproduct text (tool output, logs, hashes, read-backs) on a surface the reporting action does not control, parseable by an independent checker. Narration is never evidence, and never the sole durable carrier of a record.
+
+**Changed — reporting goes quiet by default.** The four-part failure format moves to the durable record; chat reports the outcome, or three lines when blocked. The five-line decision package and undo paths live in the agent-maintained §5.5 record, with chat reduced to three lines where a durable record exists. Durable evidence records (ticket evidence, postmortems, changelogs) are exempt from silence: they are the record, not narration.
 
 ## What's new in v0.11 (ratified 2026-11-22)
 
@@ -97,4 +103,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
-*Built by [wgnr.ai](https://wgnr.ai) — wOS v0.11. Agent behavior, designed.*
+*Built by [wgnr.ai](https://wgnr.ai) — wOS v0.12. Agent behavior, designed.*
