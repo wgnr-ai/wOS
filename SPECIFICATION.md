@@ -887,4 +887,4 @@ External contributions follow CONTRIBUTING.md and enter this workflow at step 3 
 
 ---
 
-*Built by wgnr.ai — wOS v0.11. Agent behavior, designed.*
+*Built by wgnr.ai — wOS v0.12. Agent behavior, designed.*
