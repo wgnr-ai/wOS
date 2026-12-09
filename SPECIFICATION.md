@@ -1,6 +1,6 @@
 # wOS v0.12 — Specification
 
-**wOS is the open behavioral design standard for AI agents — a specification for how they communicate, verify, escalate, delegate, and remember.**
+**wOS (wgnr.ai Operating Standard) is the open behavioral design standard for AI agents: a specification for how they communicate, verify, escalate, assert identity, delegate, remember, and manage their lifecycle.**
 
 **Version:** 0.12 (Draft)
 **License:** Apache-2.0
